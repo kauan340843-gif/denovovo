@@ -1,0 +1,62 @@
+{
+  "charge": {
+    "subtitle": "subtitles.arcanemagic.charge",
+    "sounds": [
+      "arcanemagic:charge"
+    ]
+  },
+  "cast": {
+    "subtitle": "subtitles.arcanemagic.cast",
+    "sounds": [
+      "arcanemagic:cast"
+    ]
+  },
+  "crystal": {
+    "subtitle": "subtitles.arcanemagic.crystal",
+    "sounds": [
+      "arcanemagic:crystal"
+    ]
+  },
+  "explosion": {
+    "subtitle": "subtitles.arcanemagic.explosion",
+    "sounds": [
+      "arcanemagic:explosion"
+    ]
+  },
+  "impact": {
+    "subtitle": "subtitles.arcanemagic.impact",
+    "sounds": [
+      "arcanemagic:impact"
+    ]
+  },
+  "crack": {
+    "subtitle": "subtitles.arcanemagic.crack",
+    "sounds": [
+      "arcanemagic:crack"
+    ]
+  },
+  "celestial": {
+    "subtitle": "subtitles.arcanemagic.celestial",
+    "sounds": [
+      "arcanemagic:celestial"
+    ]
+  },
+  "no_mana": {
+    "subtitle": "subtitles.arcanemagic.no_mana",
+    "sounds": [
+      "arcanemagic:no_mana"
+    ]
+  },
+  "thunder": {
+    "subtitle": "subtitles.arcanemagic.thunder",
+    "sounds": [
+      "arcanemagic:thunder"
+    ]
+  },
+  "heal": {
+    "subtitle": "subtitles.arcanemagic.heal",
+    "sounds": [
+      "arcanemagic:heal"
+    ]
+  }
+}
