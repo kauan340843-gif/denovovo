@@ -9,18 +9,16 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - name: Juntar as partes
-        run: |
-          mkdir proj
-          for d in ultimate*/; do cp -r "$d". proj/; done
-          ls -R proj | head -50
+      - name: Abrir o zip
+        run: unzip -q ArcaneMagic-GitHub-CurseForge.zip -d proj
       - name: Compilar
         working-directory: proj
         run: |
           chmod +x gradlew
           ./gradlew build --stacktrace
+      - name: Conferir o jar
+        run: unzip -l proj/build/libs/*.jar | grep neoforge.mods.toml
       - uses: actions/upload-artifact@v4
         with:
           name: ArcaneMagic
           path: proj/build/libs/*.jar
-          if-no-files-found: error
